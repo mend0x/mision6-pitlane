@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-asfalto: #101318;
+  --color-panel: #191e27;
+  --color-borde: #343c48;
+  --color-acento: #ff5252;
+  --color-suave: #b6c0cd;
+  --font-sans: Arial, Helvetica, sans-serif;
+  --radius-tarjeta: 1.25rem;
+}
+
+body { background: var(--color-asfalto); color: #f5f7fa; }
+:focus-visible { outline: 2px solid var(--color-acento); outline-offset: 4px; }
+::selection { background: var(--color-acento); color: #101318; }
