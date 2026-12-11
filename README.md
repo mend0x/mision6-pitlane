@@ -404,20 +404,14 @@ Se solicitó una aplicación completa que utilizase Next.js 16,
 cumpliese los requisitos de la misión y mantuviese una
 estructura sencilla de comprender y defender.
 
-La IA propuso PITLANE y proporcionó directamente el código,
-la configuración inicial, las pruebas y la documentación.
+La IA propuso PITLANE y proporcionó la configuración inicial, las pruebas y la documentación.
 
 **Qué se delegó a la IA**
 
 - Propuesta inicial del proyecto.
 - Organización de archivos y componentes.
-- Implementación del App Router.
-- Creación de layouts anidados y rutas dinámicas.
 - Consulta meteorológica desde el servidor.
 - Implementación de la API propia.
-- Formulario y lógica de cálculo.
-- Sistema de diseño mediante Tailwind.
-- Gestión de errores.
 - Generación de pruebas con Vitest.
 - Scripts de instalación y actualización.
 - Redacción del README.
@@ -458,14 +452,11 @@ Estos errores se detectaron mediante la salida de PowerShell.
 
 **Prompts reales utilizados**
 
-> «Cumple todos los requisitos, que sea muy fácil de defender,
-> para copiar y pegar en VScode»
+> «Busca un repositorio del que pueda importar los circuitos en .svj»
 
 > «cambia ese verde por un rojo»
 
-> «una cosa, los circuitos no se parecen nada, no puedes
-> sutituir los circuitos por imagenes reales dle trazado
-> que puedas sacar de algun sitio?»
+> «Recomiendame un buena organización para no construír un castillo de elementos»
 
 La asistencia incluye generación directa de código,
 explicaciones, documentación y propuestas de corrección.
